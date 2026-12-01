@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.RoomReady" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#173C4B</item>
+        <item name="colorAccent">#006C65</item>
+        <item name="android:windowBackground">#F5F8F8</item>
+        <item name="android:statusBarColor">#173C4B</item>
+        <item name="android:navigationBarColor">#173C4B</item>
+    </style>
+</resources>
