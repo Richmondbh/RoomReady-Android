@@ -1,3 +1,15 @@
 <resources>
     <string name="app_name" translatable="false">RoomReady</string>
+    <string name="choose_room">Choose a room to check its equipment or review previous inspections.</string>
+    <string name="classroom_101">Classroom 101</string>
+    <string name="classroom_204">Classroom 204</string>
+    <string name="meeting_room">Meeting room</string>
+    <string name="checklist_title">Room checklist</string>
+    <string name="choose_status">Check each item and select its status.</string>
+    <string name="display">Projector or display</string>
+    <string name="sound">Audio</string>
+    <string name="network">Wi-Fi connection</string>
+    <string name="passed">Pass</string>
+    <string name="failed">Fail</string>
+    <string name="unchecked">Not checked</string>
 </resources>

@@ -24,6 +24,9 @@ class RoomsFragment : Fragment() {
         for (room in Room.entries) {
             val row = RowRoomBinding.inflate(inflater, binding.roomList, false)
             row.root.setText(room.label)
+            row.root.setOnClickListener {
+                (requireActivity() as MainActivity).showChecklist(room)
+            }
             binding.roomList.addView(row.root)
         }
         return binding.root

@@ -15,4 +15,11 @@ class MainActivity : AppCompatActivity() {
                 .commit()
         }
     }
+    fun showChecklist(room: Room) {
+        supportFragmentManager.beginTransaction()
+            .setReorderingAllowed(true)
+            .replace(R.id.screen_container, ChecklistFragment.newInstance(room))
+            .addToBackStack(null)
+            .commit()
+    }
 }
