@@ -15,6 +15,7 @@ class MainActivity : AppCompatActivity() {
                 .commit()
         }
     }
+
     fun showChecklist(room: Room) {
         supportFragmentManager.beginTransaction()
             .setReorderingAllowed(true)
