@@ -1,0 +1,3 @@
+<resources>
+    <dimen name="screen_padding">40dp</dimen>
+</resources>

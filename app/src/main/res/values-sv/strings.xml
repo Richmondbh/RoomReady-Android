@@ -1,0 +1,31 @@
+<resources>
+    <string name="choose_room">Välj ett rum för att kontrollera utrustningen eller se tidigare kontroller.</string>
+    <string name="classroom_101">Klassrum 101</string>
+    <string name="classroom_204">Klassrum 204</string>
+    <string name="meeting_room">Mötesrum</string>
+    <string name="checklist_title">Checklista för rummet</string>
+    <string name="choose_status">Kontrollera utrustningen och välj ett resultat för varje punkt.</string>
+    <string name="display">Projektor eller skärm</string>
+    <string name="sound">Ljud</string>
+    <string name="network">Wi-Fi-anslutning</string>
+    <string name="passed">Godkänd</string>
+    <string name="failed">Underkänd</string>
+    <string name="unchecked">Ej kontrollerad</string>
+    <string name="save_inspection">Spara kontroll</string>
+    <string name="inspection_saved">Kontrollen har sparats.</string>
+    <string name="save_failed">Kontrollen kunde inte sparas. Försök igen.</string>
+    <string name="check_one_item">Kontrollera minst en punkt innan du sparar.</string>
+    <string name="start_inspection">Starta kontroll</string>
+    <string name="history_title">Kontrollhistorik</string>
+    <string name="history_empty">Det finns inga sparade kontroller för det här rummet.</string>
+    <string name="history_failed">Kontrollhistoriken kunde inte läsas in.</string>
+    <string name="inspection_details">Projektor eller skärm: %1$s\nLjud: %2$s\nWi-Fi-anslutning: %3$s</string>
+    <string name="close">Stäng</string>
+    <string name="start_for_room">Starta kontroll: %1$s</string>
+    <string name="history_for_room">Kontrollhistorik: %1$s</string>
+    <string name="language">Språk</string>
+    <plurals name="history_row">
+        <item quantity="one">%1$s · %2$d underkänd punkt</item>
+        <item quantity="other">%1$s · %2$d underkända punkter</item>
+    </plurals>
+</resources>
