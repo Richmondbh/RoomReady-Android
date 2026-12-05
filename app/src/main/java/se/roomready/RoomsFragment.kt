@@ -4,6 +4,9 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.appcompat.app.AlertDialog
+import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import androidx.fragment.app.Fragment
 import se.roomready.databinding.FragmentRoomsBinding
 import se.roomready.databinding.RowRoomBinding
@@ -33,6 +36,17 @@ class RoomsFragment : Fragment() {
                 (requireActivity() as MainActivity).showHistory(room)
             }
             binding.roomList.addView(row.root)
+        }
+        binding.language.setOnClickListener {
+            val languageTags = arrayOf("en", "sv")
+            AlertDialog.Builder(requireContext())
+                .setTitle(R.string.language)
+                .setItems(R.array.languages) { _, selected ->
+                    AppCompatDelegate.setApplicationLocales(
+                        LocaleListCompat.forLanguageTags(languageTags[selected])
+                    )
+                }
+                .show()
         }
         return binding.root
     }
