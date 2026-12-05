@@ -23,9 +23,14 @@ class RoomsFragment : Fragment() {
         val binding = FragmentRoomsBinding.inflate(inflater, container, false)
         for (room in Room.entries) {
             val row = RowRoomBinding.inflate(inflater, binding.roomList, false)
-            row.root.setText(room.label)
-            row.root.setOnClickListener {
+            row.roomName.setText(room.label)
+            row.roomButton.setOnClickListener {
                 (requireActivity() as MainActivity).showChecklist(room)
+            }
+            row.roomButton.contentDescription = getString(R.string.start_for_room, getString(room.label))
+            row.historyButton.contentDescription = getString(R.string.history_for_room, getString(room.label))
+            row.historyButton.setOnClickListener {
+                (requireActivity() as MainActivity).showHistory(room)
             }
             binding.roomList.addView(row.root)
         }

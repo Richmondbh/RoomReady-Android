@@ -16,4 +16,16 @@
     <string name="inspection_saved">Inspection saved.</string>
     <string name="save_failed">Could not save the inspection. Try again.</string>
     <string name="check_one_item">Check at least one item before saving.</string>
+    <string name="start_inspection">Start inspection</string>
+    <string name="history_title">Inspection history</string>
+    <string name="history_empty">No inspections have been saved for this room.</string>
+    <string name="history_failed">Could not load inspections.</string>
+    <string name="inspection_details">Projector or display: %1$s\nAudio: %2$s\nWi-Fi connection: %3$s</string>
+    <string name="close">Close</string>
+    <plurals name="history_row">
+        <item quantity="one">%1$s · %2$d failed check</item>
+        <item quantity="other">%1$s · %2$d failed checks</item>
+    </plurals>
+    <string name="start_for_room">Start inspection: %1$s</string>
+    <string name="history_for_room">Inspection history: %1$s</string>
 </resources>
