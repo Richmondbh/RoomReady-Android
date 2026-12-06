@@ -33,8 +33,13 @@
         <LinearLayout android:id="@+id/inspection_list"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
+            android:orientation="vertical" />
 
-        </LinearLayout>
+        <Button
+            android:id="@+id/back_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/back_to_rooms" />
+
     </LinearLayout>
 </ScrollView>

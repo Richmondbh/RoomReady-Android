@@ -21,6 +21,9 @@ class HistoryFragment : Fragment() {
         val binding = FragmentHistoryBinding.inflate(inflater, container, false)
         val room = Room.valueOf(requireNotNull(requireArguments().getString(ROOM_KEY)))
         binding.roomName.setText(room.label)
+        binding.backButton.setOnClickListener {
+            parentFragmentManager.popBackStack()
+        }
 
         val inspections = try {
             InspectionDatabase(requireContext()).use { it.forRoom(room) }

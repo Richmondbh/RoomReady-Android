@@ -28,4 +28,5 @@
         <item quantity="one">%1$s · %2$d underkänd punkt</item>
         <item quantity="other">%1$s · %2$d underkända punkter</item>
     </plurals>
+    <string name="back_to_rooms">Tillbaka till rumsval</string>
 </resources>

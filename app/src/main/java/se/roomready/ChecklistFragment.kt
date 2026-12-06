@@ -19,6 +19,9 @@ class ChecklistFragment : Fragment() {
         val binding = FragmentChecklistBinding.inflate(inflater, container, false)
         val room = Room.valueOf(requireNotNull(requireArguments().getString(ROOM_KEY)))
         binding.roomName.setText(room.label)
+        binding.backButton.setOnClickListener {
+            parentFragmentManager.popBackStack()
+        }
         binding.saveButton.setOnClickListener {
             val inspection = Inspection(
                 room,
